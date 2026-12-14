@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailprobe"
+version = "0.1.0"
+description = "Free email validator: asks the mail server if a mailbox exists, sends nothing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+dns = ["dnspython>=2.4,<3"]
+test = ["pytest>=8"]
+
+[project.scripts]
+mailprobe = "mailprobe:main"
+
+[tool.setuptools]
+py-modules = ["mailprobe"]

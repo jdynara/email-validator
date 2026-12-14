@@ -1,0 +1,2 @@
+# Optional. Without it the validator uses the system's nslookup.
+dnspython>=2.4,<3
